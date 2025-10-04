@@ -1,2 +1,9 @@
-# expense-mangement
-Automated, full-stack Expense Management with OCR receipt scanning and multi-level, conditional approval flows. Features Admin, Manager, Employee roles, multi-currency support, and transparency to replace manual, error-prone reimbursement. Fast, compliant, and efficient..
+# Expense Management System
+
+## Setup
+1. Run `npm install`
+2. Run `npm start`
+
+## Login
+- Email: admin@company.com
+- Password: password123
